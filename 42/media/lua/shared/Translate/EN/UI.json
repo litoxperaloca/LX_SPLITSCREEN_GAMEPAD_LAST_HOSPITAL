@@ -1,0 +1,8 @@
+{
+    "UI_LXLH_call": "(X) Call player 1 here",
+    "UI_LXLH_far": "Player 1 has to be closer",
+    "UI_LXLH_back": "Hold (X): go to player 1",
+    "UI_LXLH_hello": "Player 1 leads the story. You can help with everything.",
+    "UI_LXLH_inside": "Nobody leaves the hospital yet",
+    "UI_LXLH_up": "You come to yourself next to player 1"
+}

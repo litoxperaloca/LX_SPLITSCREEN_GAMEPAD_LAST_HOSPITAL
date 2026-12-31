@@ -1,0 +1,32 @@
+{
+  "UI_LXLH_call": {
+    "EN": "(X) Call player 1 here",
+    "ES": "(X) Llamar al jugador 1",
+    "RU": "(X) Позвать игрока 1"
+  },
+  "UI_LXLH_far": {
+    "EN": "Player 1 has to be closer",
+    "ES": "El jugador 1 tiene que estar más cerca",
+    "RU": "Игрок 1 должен быть ближе"
+  },
+  "UI_LXLH_back": {
+    "EN": "Hold (X): go to player 1",
+    "ES": "Mantener (X): ir con el jugador 1",
+    "RU": "Удерживать (X): к игроку 1"
+  },
+  "UI_LXLH_hello": {
+    "EN": "Player 1 leads the story. You can help with everything.",
+    "ES": "El jugador 1 lleva la historia. Podés ayudar en todo.",
+    "RU": "Историю ведёт игрок 1. Помогать можно во всём."
+  },
+  "UI_LXLH_inside": {
+    "EN": "Nobody leaves the hospital yet",
+    "ES": "Todavía nadie sale del hospital",
+    "RU": "Из больницы пока никто не выходит"
+  },
+  "UI_LXLH_up": {
+    "EN": "You come to yourself next to player 1",
+    "ES": "Volvés en vos al lado del jugador 1",
+    "RU": "Вы приходите в себя рядом с игроком 1"
+  }
+}
