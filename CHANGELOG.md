@@ -11,3 +11,4 @@ Primera versión, sobre Last Hospital 1.2.1. Probada solo fuera del juego.
 - Soldados, francotiradores, muertos y fuego tienen en cuenta a los dos.
 - LX_SplitAim, LX_CoopFixes y los demás LX de pantalla partida no se duermen durante la historia.
 - Rendimiento: reflectores con menos pasos y solo si alguien los ve, imágenes de las escenas que se sueltan de la placa de video y textos cortados una sola vez.
+- Portada, ícono y ficha del Workshop en inglés, español y ruso.

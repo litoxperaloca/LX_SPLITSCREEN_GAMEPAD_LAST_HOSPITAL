@@ -1,0 +1,72 @@
+version=1
+id=
+title=LX Last Hospital Split-Screen + Gamepad [B42]
+description=[h1]LX Last Hospital Split-Screen + Gamepad[/h1]
+description=Splitscreen / split screen / local couch co-op and controller / gamepad patch for Last Hospital, on Project Zomboid Build 42 (B42). Two players, one PC, a controller each.
+description=Last Hospital tells its story to one player. In split-screen it kept mixing up who the hero was, and player 2 was left out of the scenes.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]Scenes for both[/b] - Both halves show the same scene, both players are protected while it lasts, and both controllers work in dialogues and small games.
+description=[*][b]Player 1 leads, player 2 helps[/b] - Player 2 presses X on a goal to call player 1, or holds X to go back to player 1.
+description=[*][b]Player 2 stays in the story[/b] - Never left behind when the story moves, and comes round next to player 1 instead of dying before the ending.
+description=[*][b]Everything on your own half[/b] - Tasks, tips, the countdown and the sights.
+description=[*][b]Danger counts both[/b] - Soldiers and snipers go for the more exposed player.
+description=[*][b]Less work per frame[/b] - Searchlights recalculate the light less often, and pictures of finished scenes leave video memory.
+description=[*][b]LX Split Aim and LX Co-op Fixes keep working[/b] - The original puts other mods to sleep during the story. These stay awake.
+description=[/list]
+description=[b]Early version:[/b] tested outside the game so far. If something breaks, tell me in which scene. Hiding, taking cover on the bridge and climbing the ladder are for player 1 only.
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405]Last Hospital[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]. [b]Load it AFTER[/b] Last Hospital and ZombieBuddy.
+description=[b]!![/b] First launch: ZombieBuddy asks you to approve this mod's JAR by its SHA-256 before loading it. That is normal.
+description=[b]Install:[/b] Subscribe, enable it under Mods and start a NEW game in Last Hospital. Add player 2 when the first scene in the hall ends.
+description=Nothing of Last Hospital is redistributed: its files are read from your installed copy and patched in memory. With one player the story is the original one.
+description=[b]License:[/b] CC0 1.0 - public domain. [b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Parche de pantalla dividida (splitscreen, split screen, coop local) y mandos (controller, gamepad) para Last Hospital, en Project Zomboid Build 42 (B42). Dos jugadores, una PC, un mando cada uno.
+description=Last Hospital le cuenta su historia a un solo jugador. En pantalla dividida confundía quién era el protagonista y el jugador 2 quedaba afuera de las escenas.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]Escenas para los dos[/b] - Las dos mitades muestran la misma escena, los dos están protegidos mientras dura y los dos mandos sirven en los diálogos y los minijuegos.
+description=[*][b]El jugador 1 lleva la historia y el 2 ayuda[/b] - El 2 aprieta X en un objetivo para llamar al 1, o la mantiene para volver con él.
+description=[*][b]El jugador 2 sigue en la historia[/b] - No se queda atrás cuando la historia cambia de lugar, y en vez de morir antes del final vuelve en sí al lado del 1.
+description=[*][b]Todo en tu mitad[/b] - Tareas, consejos, cuenta regresiva y miras.
+description=[*][b]El peligro cuenta a los dos[/b] - Soldados y francotiradores van contra el más expuesto.
+description=[*][b]Menos trabajo por cuadro[/b] - Los reflectores recalculan la luz menos veces y las imágenes de las escenas terminadas salen de la memoria de video.
+description=[*][b]LX Split Aim y LX Co-op Fixes siguen andando[/b] - El original duerme a los demás mods durante la historia. Estos quedan despiertos.
+description=[/list]
+description=[b]Versión temprana:[/b] por ahora probada fuera del juego. Si algo falla, contame en qué escena. Esconderse, cubrirse en el puente y subir la escalera son solo del jugador 1.
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405]Last Hospital[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]. [b]Cargá este DESPUÉS de[/b] Last Hospital y ZombieBuddy.
+description=[b]!![/b] Primer arranque: ZombieBuddy te pide aprobar el JAR de este mod por su SHA-256 antes de cargarlo. Es normal.
+description=[b]Instalación:[/b] Suscribite, activalo en Mods y empezá una partida NUEVA en Last Hospital. Sumá al jugador 2 cuando termine la primera escena del hall.
+description=No se redistribuye nada de Last Hospital: sus archivos se leen de tu copia instalada y se parchean en memoria. Con un solo jugador la historia es la original.
+description=[b]Licencia:[/b] CC0 1.0 - dominio público. [b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Патч разделённого экрана (splitscreen, split screen, локальный кооп) и геймпадов для Last Hospital, Project Zomboid Build 42 (B42). Два игрока, один ПК, у каждого свой геймпад.
+description=Last Hospital рассказывает историю одному игроку. На разделённом экране мод путал, кто главный герой, а второй игрок не участвовал в сценах.
+description=
+description=[h2]Что делает[/h2]
+description=[list]
+description=[*][b]Сцены для двоих[/b] - Одна сцена на обеих половинах, оба игрока защищены, работают оба геймпада.
+description=[*][b]Первый ведёт, второй помогает[/b] - X у цели зовёт первого игрока, удержание X возвращает к нему.
+description=[*][b]Второй остаётся в истории[/b] - Не отстаёт и не погибает до финала, а приходит в себя рядом с первым.
+description=[*][b]Всё на своей половине[/b] - Задачи, подсказки, обратный отсчёт и прицелы.
+description=[*][b]Опасность для обоих[/b] - Солдаты и снайперы выбирают более открытого игрока.
+description=[*][b]Меньше работы на кадр[/b] - Свет пересчитывается реже, картинки прошедших сцен выгружаются из видеопамяти.
+description=[*][b]LX Split Aim и LX Co-op Fixes работают[/b] - Оригинал усыпляет другие моды на время истории, эти остаются включены.
+description=[/list]
+description=[b]Ранняя версия:[/b] проверена пока только вне игры. Прятаться, укрываться на мосту и лезть по лестнице может только первый игрок.
+description=[b]Требует:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405]Last Hospital[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]. [b]Загружать ПОСЛЕ[/b] Last Hospital и ZombieBuddy.
+description=[b]!![/b] Первый запуск: ZombieBuddy попросит одобрить JAR этого мода по его SHA-256. Это нормально.
+description=[b]Установка:[/b] Подпишитесь, включите мод и начните НОВУЮ игру в Last Hospital. Второго игрока добавьте после первой сцены в холле.
+description=Файлы Last Hospital не распространяются: они читаются из вашей копии и меняются в памяти.
+description=[b]Лицензия:[/b] CC0 1.0 - общественное достояние. [b]Полное описание:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+tags=Build 42;Multiplayer;Misc
+visibility=public
