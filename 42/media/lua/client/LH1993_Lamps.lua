@@ -29,14 +29,62 @@ return LXLH.LoadPatched("media/lua/client/LH1993_Lamps.lua", {
 ]=],
     },
     {
-        id = "ventanas_con_menos_pasos",
+        id = "ventanas_fijas",
+        group = "luces_fijas",
         count = 1,
         find = [=[
     if now - sweepAt < 180 and now >= sweepAt then return end
 ]=],
         repl = [=[
-    if now - sweepAt < LXLH.SWEEP and now >= sweepAt then return end
+    if LXLH.lite or now - sweepAt < 180 and now >= sweepAt then return end
 ]=],
+    },
+    {
+        id = "ventanas_sin_reflector",
+        group = "luces_fijas",
+        count = 1,
+        find = [=[
+        if k == 3 then return BEAM[1]]=],
+        repl = [=[
+        if k == 3 and not LXLH.lite then return BEAM[1]]=],
+    },
+    {
+        id = "lamparas_que_no_parpadean",
+        group = "luces_fijas",
+        count = 1,
+        find = [=[
+local function flicker(now)
+]=],
+        repl = [=[
+local function flicker(now)
+    if LXLH.lite then return end
+]=],
+    },
+    {
+        id = "lamparas_todas_juntas",
+        count = 1,
+        find = [=[
+if new >= 6 then break end]=],
+        repl = [=[
+if new >= LXLH.many(6, 64) then break end]=],
+    },
+    {
+        id = "lamparas_mas_espaciadas",
+        count = 1,
+        find = [=[
+    if now - at < 200 and now >= at then return end
+]=],
+        repl = [=[
+    if now - at < LXLH.many(200, 600) and now >= at then return end
+]=],
+    },
+    {
+        id = "luces_que_van_con_alguien",
+        count = 1,
+        find = [=[
+for k, q in pairs(L.extra) do if not lit["x" .. k]]=],
+        repl = [=[
+for k, q in pairs(L.extra) do if LXLH.steady(k) and not lit["x" .. k]]=],
     },
     {
         id = "luces_en_calma",

@@ -28,5 +28,60 @@
     "EN": "You come to yourself next to player 1",
     "ES": "Volvés en vos al lado del jugador 1",
     "RU": "Вы приходите в себя рядом с игроком 1"
+  },
+  "UI_LXLH_name": {
+    "EN": "LX Last Hospital Split-Screen + Gamepad",
+    "ES": "LX Last Hospital: pantalla dividida y mandos",
+    "RU": "LX Last Hospital: разделённый экран и геймпад"
+  },
+  "UI_LXLH_desc": {
+    "EN": "Changes take effect at once, except pictures and vehicles already loaded: for those, restart the game.",
+    "ES": "Los cambios valen enseguida, menos en las imágenes y los vehículos ya cargados: para eso hay que reiniciar el juego.",
+    "RU": "Изменения действуют сразу, кроме уже загруженных картинок и машин: для них перезапустите игру."
+  },
+  "UI_LXLH_lite": {
+    "EN": "Light mode (recommended)",
+    "ES": "Modo liviano (recomendado)",
+    "RU": "Облегчённый режим (рекомендуется)"
+  },
+  "UI_LXLH_lite_tip": {
+    "EN": "Steady lights, a brighter night, the way to the goal drawn as dots, smaller scene pictures, simpler army vehicles and fewer flames. The story does not change. Turn it off to see the original effects.",
+    "ES": "Luces fijas, noche más clara, el camino al objetivo con puntos, imágenes de las escenas más chicas, vehículos del ejército más simples y menos llamas. La historia no cambia. Apagalo para ver los efectos originales.",
+    "RU": "Неподвижный свет, более светлая ночь, путь к цели точками, уменьшенные картинки сцен, упрощённые армейские машины и меньше огня. История не меняется. Выключите, чтобы видеть исходные эффекты."
+  },
+  "UI_LXLH_whole": {
+    "EN": "Full-screen scenes for two",
+    "ES": "Escenas a pantalla completa de a dos",
+    "RU": "Сцены на весь экран вдвоём"
+  },
+  "UI_LXLH_whole_tip": {
+    "EN": "With two players both halves of a scene show the same thing: it fills the screen and the world is drawn only once, which is much lighter. Turn it off if a scene looks wrong.",
+    "ES": "De a dos, las dos mitades de una escena muestran lo mismo: ocupa toda la pantalla y el mundo se dibuja una sola vez, mucho más liviano. Apagalo si alguna escena se ve mal.",
+    "RU": "Вдвоём обе половины экрана показывают в сцене одно и то же: она занимает весь экран, а мир рисуется один раз, это намного легче. Отключите, если какая-то сцена выглядит неправильно."
+  },
+  "UI_LXLH_fewer": {
+    "EN": "Fewer zombies and soldiers",
+    "ES": "Menos zombis y soldados",
+    "RU": "Меньше зомби и солдат"
+  },
+  "UI_LXLH_fewer_tip": {
+    "EN": "About a third of the zombies on each floor and half of the soldiers. Counts from the next floor that fills up. It also makes the night easier.",
+    "ES": "Cerca de un tercio de los zombis en cada piso y la mitad de los soldados. Vale desde el próximo piso que se llene. También hace la noche más fácil.",
+    "RU": "Примерно треть зомби на каждом этаже и половина солдат. Действует со следующего заполняемого этажа. Ночь при этом легче."
+  },
+  "UI_LXLH_does": {
+    "EN": "player 1 does it",
+    "ES": "lo hace el jugador 1",
+    "RU": "делает игрок 1"
+  },
+  "UI_LXLH_busy": {
+    "EN": "Player 1 is busy",
+    "ES": "El jugador 1 está ocupado",
+    "RU": "Игрок 1 занят"
+  },
+  "UI_LXLH_called": {
+    "EN": "Player 2 called you to this task",
+    "ES": "El jugador 2 te llamó a esta tarea",
+    "RU": "Игрок 2 позвал вас к этой задаче"
   }
 }

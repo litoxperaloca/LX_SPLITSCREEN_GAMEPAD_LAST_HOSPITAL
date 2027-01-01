@@ -18,6 +18,7 @@ local function press(c, b)
         repl = [=[
 local function press(c, b)
     local num = c.joypad and c.joypad.player
+    if not num and LH1993_INTRO then return true end
     if num and num > 0 and not scene() and not menu() then return LXLH.matePress(c.joypad, b) end
     Pad.id = c.id
     LXLH.hold(held, c.id, b, true)

@@ -7,6 +7,14 @@ require "LXLH_Core"
 
 return LXLH.LoadPatched("media/lua/client/LH1993_Morning.lua", {
     {
+        id = "ronda_sin_revisar_todo_siempre",
+        count = 1,
+        find = [=[
+W.clean(); if W.early(S.story()) then W.tables(300) end]=],
+        repl = [=[
+if LXLH.turn("strays", 500) then W.clean() end; if W.early(S.story()) then W.tables(LXLH.many(300, 40)) end]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[

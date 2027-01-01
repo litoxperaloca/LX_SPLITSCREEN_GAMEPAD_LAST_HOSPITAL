@@ -234,6 +234,16 @@ end)
 
 function LXLH.isWatching(num) return cast ~= nil and cast[num] ~= nil end
 
+-- Las dos mitades muestran lo mismo: el mundo se dibuja una vez, a pantalla completa. Se pide en cada cuadro, tambien en
+-- pausa: si esto deja de correr, el juego vuelve solo a las dos mitades.
+local asked = false
+Events.OnTickEvenPaused.Add(function()
+    local want = LXLH.whole and cast ~= nil and LXLH.two()
+    if not lxlh_oneView or not want and not asked then return end
+    asked = want
+    lxlh_oneView(want)
+end)
+
 -- Una partida cerrada en medio de una escena guarda la proteccion puesta.
 Events.OnCreatePlayer.Add(function(num, p)
     if num > 0 and p and not LXLH.scene() then guard(p, false) end

@@ -7,6 +7,16 @@ require "LXLH_Core"
 
 return LXLH.LoadPatched("media/lua/client/LH1993_Medals.lua", {
     {
+        id = "logro_debajo_de_los_avisos",
+        count = 1,
+        find = [=[
+local x, y = w - (bw + 16) * v, 64 * u
+]=],
+        repl = [=[
+local x, y = w - (bw + 16) * v, LXLH.medalTop(64 * u, bh, h, now)
+]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[

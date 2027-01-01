@@ -10,7 +10,7 @@
 
 **English** · [Español](README.es.md) · [Русский](README.ru.md)
 
-`Project Zomboid B42.21+` · `v0.1.0` · `CC0` · [What's new](CHANGELOG.md)
+`Project Zomboid B42.21+` · `v0.2.0` · `CC0` · [What's new](CHANGELOG.md)
 
 </div>
 
@@ -33,14 +33,32 @@ Last Hospital tells its story to one player. In split-screen it kept mixing up w
 
 <h3><img src=".github/img/t-hace.en.svg" alt="What it does" width="100%"></h3>
 
-- **Scenes for both.** Both halves show the same scene, both players are protected while it lasts, and both controllers work in dialogues and small games.
+- **Scenes for both.** The scene fills the screen and the world is drawn only once, both players are protected while it lasts, and both controllers work in dialogues and small games.
 - **Player 1 leads, player 2 helps.** Player 2 presses X on a goal to call player 1, or holds X to go back to player 1.
 - **Player 2 stays in the story.** Never left behind when the story moves, and comes round next to player 1 instead of dying before the ending.
 - **Everything on your own half.** Tasks, tips, the countdown and the sights.
 - **Danger counts both.** Soldiers and snipers go for the more exposed player.
-- **Less work per frame.** Searchlights recalculate the light less often, and pictures of finished scenes leave video memory.
+- **Light mode, made for modest PCs.** Steady lights, lighter pictures and vehicles, and fewer zombies. On by default, and you can turn it off.
 - **LX Split Aim and LX Co-op Fixes keep working.** The original puts other mods to sleep during the story. These stay awake.
 - **Nothing of Last Hospital is redistributed.** Its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen when the game starts.
+
+### Light mode
+
+The original asks for a lot: searchlights that never stop moving, armoured vehicles of 86,000 triangles, about 6 GB of uncompressed pictures and more than 300 zombies in one building. Light mode is on by default. Change it in **Options → MODS → LX Last Hospital**.
+
+| What | With light mode |
+|---|---|
+| Lights | Steady: no sweeping searchlights, flickering lamps or moving torches. |
+| Night | Brighter and even, indoors and outdoors. |
+| Way to the goal | Dots on the screen instead of a lit floor. |
+| Scene pictures | Up to 800 pixels a side; animations, up to 500. |
+| Army vehicles | About a twentieth of the triangles. |
+| Scenes that fill the screen | The world behind them is not drawn. |
+| Water and fire | Water rises in steps and fewer flames are drawn. |
+
+Separately, **Fewer zombies and soldiers** leaves a third of the zombies on each floor and half of the soldiers. It also makes the night easier.
+
+The story and the goals are the same.
 
 ### With other mods
 
@@ -53,7 +71,7 @@ Player 1 is the lead and player 2 comes along.
 | When | What happens |
 |---|---|
 | Player 2 joins | They appear next to player 1. They can join when the first scene in the hall ends. |
-| In a scene | Both halves show the same. Both players are protected, and both controllers work in dialogues and small games. |
+| In a scene | It fills the screen; with the option off, both halves show the same. Both players are protected, and both controllers work in dialogues and small games. |
 | When it ends | Each goes back to where they were. If the scene took player 1 somewhere else, player 2 appears next to them. |
 | <kbd>X</kbd> on a goal (player 2) | Calls player 1, if they are within 14 tiles and on the same floor. |
 | <kbd>X</kbd> held (player 2) | Goes back to player 1, if they are far away or on another floor. |
@@ -63,6 +81,12 @@ Player 1 is the lead and player 2 comes along.
 | Before the free night | Neither of you goes out to the street. |
 
 With one player the story is the original one.
+
+### Keyboard, mouse and controllers
+
+Player 1 can use keyboard and mouse or a controller; everyone else needs a controller. In a scene all of them work at once, and the prompts show the controls of whichever was used last. Outside scenes each player reads their own.
+
+Player 2 can call player 1 with <kbd>X</kbd> only when player 1 is free: if they are aiming, attacking or in the middle of an action, the prompt says so.
 
 <h3><img src=".github/img/t-instalar.en.svg" alt="Installing" width="100%"></h3>
 

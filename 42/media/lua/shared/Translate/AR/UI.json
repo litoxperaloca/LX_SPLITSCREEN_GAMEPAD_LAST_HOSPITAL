@@ -4,5 +4,16 @@
     "UI_LXLH_back": "Mantener (X): ir con el jugador 1",
     "UI_LXLH_hello": "El jugador 1 lleva la historia. Podés ayudar en todo.",
     "UI_LXLH_inside": "Todavía nadie sale del hospital",
-    "UI_LXLH_up": "Volvés en vos al lado del jugador 1"
+    "UI_LXLH_up": "Volvés en vos al lado del jugador 1",
+    "UI_LXLH_name": "LX Last Hospital: pantalla dividida y mandos",
+    "UI_LXLH_desc": "Los cambios valen enseguida, menos en las imágenes y los vehículos ya cargados: para eso hay que reiniciar el juego.",
+    "UI_LXLH_lite": "Modo liviano (recomendado)",
+    "UI_LXLH_lite_tip": "Luces fijas, noche más clara, el camino al objetivo con puntos, imágenes de las escenas más chicas, vehículos del ejército más simples y menos llamas. La historia no cambia. Apagalo para ver los efectos originales.",
+    "UI_LXLH_whole": "Escenas a pantalla completa de a dos",
+    "UI_LXLH_whole_tip": "De a dos, las dos mitades de una escena muestran lo mismo: ocupa toda la pantalla y el mundo se dibuja una sola vez, mucho más liviano. Apagalo si alguna escena se ve mal.",
+    "UI_LXLH_fewer": "Menos zombis y soldados",
+    "UI_LXLH_fewer_tip": "Cerca de un tercio de los zombis en cada piso y la mitad de los soldados. Vale desde el próximo piso que se llene. También hace la noche más fácil.",
+    "UI_LXLH_does": "lo hace el jugador 1",
+    "UI_LXLH_busy": "El jugador 1 está ocupado",
+    "UI_LXLH_called": "El jugador 2 te llamó a esta tarea"
 }

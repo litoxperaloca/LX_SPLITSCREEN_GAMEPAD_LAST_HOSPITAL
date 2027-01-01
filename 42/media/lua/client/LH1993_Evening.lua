@@ -15,6 +15,14 @@ math.min(660, w * 0.5)]=],
 LXLH.wide(660, 0.5, w)]=],
     },
     {
+        id = "casillas_de_una_vez",
+        count = 1,
+        find = [=[
+Events.LoadGridsquare.Add(function(]=],
+        repl = [=[
+LXLH.onSquare(function(]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[

@@ -28,6 +28,43 @@ if a < -m or b < -m or a > LXLH.half() + m or b > c:getScreenHeight() + m * 3 th
 ]=],
     },
     {
+        id = "agua_de_a_tandas",
+        group = "agua",
+        count = 1,
+        find = [=[
+    local t = since(h, 1)
+    if t < 0 then return end
+    if not cells then plan() end
+]=],
+        repl = [=[
+    local t = since(h, 1)
+    if t < 0 or not LXLH.waterTurn(now) then return end
+    if not cells then plan() end
+]=],
+    },
+    {
+        id = "agua_lo_mismo_de_una_vez",
+        group = "agua",
+        count = 1,
+        find = [=[
+    while put < 10 and seen < 160 do
+]=],
+        repl = [=[
+    while put < LXLH.many(10, 120) and seen < LXLH.many(160, 2400) do
+]=],
+    },
+    {
+        id = "menos_llamas",
+        count = 1,
+        find = [=[
+        table.sort(l, function(a, b) return a[1] + a[2] < b[1] + b[2] end)
+        local film = ]=],
+        repl = [=[
+        if LXLH.lite then l = H.nearest(l, p, 40) end
+        table.sort(l, function(a, b) return a[1] + a[2] < b[1] + b[2] end)
+        local film = ]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[
