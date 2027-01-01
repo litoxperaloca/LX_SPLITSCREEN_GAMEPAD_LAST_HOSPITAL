@@ -33,7 +33,7 @@ Last Hospital le cuenta su historia a un solo jugador. En pantalla dividida conf
 
 <h3><img src=".github/img/t-hace.es.svg" alt="Qué hace" width="100%"></h3>
 
-- **Escenas para los dos.** Las dos mitades muestran la misma escena, los dos están protegidos mientras dura y los dos mandos sirven en los diálogos y los minijuegos.
+- **Escenas para los dos.** La escena ocupa toda la pantalla y el mundo se dibuja una sola vez, los dos están protegidos mientras dura y los dos mandos sirven en los diálogos y los minijuegos.
 - **El jugador 1 lleva la historia y el 2 ayuda.** El 2 aprieta X en un objetivo para llamar al 1, o la mantiene para volver con él.
 - **El jugador 2 sigue en la historia.** No se queda atrás cuando la historia cambia de lugar, y en vez de morir antes del final vuelve en sí al lado del 1.
 - **Todo en tu mitad.** Tareas, consejos, cuenta regresiva y miras.
@@ -71,7 +71,7 @@ El jugador 1 es el protagonista y el 2 lo acompaña.
 | Cuándo | Qué pasa |
 |---|---|
 | Entra el jugador 2 | Aparece al lado del 1. Puede entrar cuando termina la primera escena del hall. |
-| En una escena | Las dos mitades muestran lo mismo. Los dos están protegidos y los dos mandos sirven para los diálogos y los minijuegos. |
+| En una escena | Ocupa toda la pantalla; con la opción apagada, cada mitad muestra lo mismo. Los dos están protegidos y los dos mandos sirven para los diálogos y los minijuegos. |
 | Al terminar | Cada uno vuelve a donde estaba. Si la escena llevó al 1 a otro lado, el 2 aparece junto a él. |
 | <kbd>X</kbd> en un objetivo (jugador 2) | Llama al jugador 1, si está a menos de 14 casillas y en el mismo piso. |
 | <kbd>X</kbd> mantenida (jugador 2) | Vuelve con el jugador 1, si está lejos o en otro piso. |
@@ -193,7 +193,7 @@ Si estos mods te arreglaron el coop, podés invitarme un café.
 - `LXLH_Core.lua`: quién es el protagonista en cada momento, el dibujo en cada mitad, a quién persiguen y qué mods no descansan.
 - `LXLH_Rhythm.lua`: un solo enganche para sus tareas, las luces, los textos y las imágenes que se sueltan.
 - `LXLH_Lite.lua` y `LXLH_Options.lua`: el modo liviano, sus opciones y un medidor que escribe los cuadros por segundo en `console.txt`.
-- `LXLH_Scene.lua`: las escenas de a dos y LX_SplitAim.
+- `LXLH_Scene.lua`: las escenas de a dos y LX_SplitAim. `OneView.java` dibuja el mundo una sola vez mientras duran.
 - `LXLH_Pads.lua`: los mandos y el botón X del jugador 2.
 - `LXLH_Mate.lua`: lo que le pasa al jugador 2 fuera de las escenas.
 - `java-src`: achica las imágenes y simplifica los vehículos mientras se leen del disco, suelta las imágenes de las escenas que ya terminaron y evita vueltas de más al recalcular la luz.

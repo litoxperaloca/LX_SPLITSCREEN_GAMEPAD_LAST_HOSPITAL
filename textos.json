@@ -49,6 +49,16 @@
     "ES": "Luces fijas, noche más clara, el camino al objetivo con puntos, imágenes de las escenas más chicas, vehículos del ejército más simples y menos llamas. La historia no cambia. Apagalo para ver los efectos originales.",
     "RU": "Неподвижный свет, более светлая ночь, путь к цели точками, уменьшенные картинки сцен, упрощённые армейские машины и меньше огня. История не меняется. Выключите, чтобы видеть исходные эффекты."
   },
+  "UI_LXLH_whole": {
+    "EN": "Full-screen scenes for two",
+    "ES": "Escenas a pantalla completa de a dos",
+    "RU": "Сцены на весь экран вдвоём"
+  },
+  "UI_LXLH_whole_tip": {
+    "EN": "With two players both halves of a scene show the same thing: it fills the screen and the world is drawn only once, which is much lighter. Turn it off if a scene looks wrong.",
+    "ES": "De a dos, las dos mitades de una escena muestran lo mismo: ocupa toda la pantalla y el mundo se dibuja una sola vez, mucho más liviano. Apagalo si alguna escena se ve mal.",
+    "RU": "Вдвоём обе половины экрана показывают в сцене одно и то же: она занимает весь экран, а мир рисуется один раз, это намного легче. Отключите, если какая-то сцена выглядит неправильно."
+  },
   "UI_LXLH_fewer": {
     "EN": "Fewer zombies and soldiers",
     "ES": "Menos zombis y soldados",

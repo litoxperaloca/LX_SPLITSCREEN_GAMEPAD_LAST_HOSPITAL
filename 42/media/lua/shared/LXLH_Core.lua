@@ -13,6 +13,7 @@
 LXLH = LXLH or {}
 LXLH.lite = true -- el modo liviano (LXLH_Lite): lo cambia LXLH_Options
 LXLH.fewer = true -- menos zombis y soldados: tambien
+LXLH.whole = true -- las escenas a pantalla completa, con el mundo dibujado una sola vez: tambien
 
 require("LXLH_Patch").install(LXLH, require("LXLH_Target"), "LoadPatched")
 
@@ -248,8 +249,11 @@ local AT = { -- que argumentos son x, y de cada funcion de dibujo
     drawTextCentre = { { 2, 3 } }, drawLine2 = { { 1, 2 }, { 3, 4 } }, drawTextureAllPoint = { { 2, 3 }, { 4, 5 }, { 6, 7 }, { 8, 9 } },
 }
 
+-- Este cuadro tiene una sola vista, la del jugador 1, a pantalla completa (OneView.java).
+function LXLH.oneView() return lxlh_isOneView ~= nil and lxlh_isOneView() end
+
 function LXLH.twice(ui, fn, ...)
-    if getNumActivePlayers() < 2 or not ui.setStencilRect then return fn(...) end
+    if getNumActivePlayers() < 2 or not ui.setStencilRect or LXLH.oneView() then return fn(...) end
     local calls = {}
     local own = {}
     for name in pairs(AT) do

@@ -9,6 +9,8 @@
     "UI_LXLH_desc": "Changes take effect at once, except pictures and vehicles already loaded: for those, restart the game.",
     "UI_LXLH_lite": "Light mode (recommended)",
     "UI_LXLH_lite_tip": "Steady lights, a brighter night, the way to the goal drawn as dots, smaller scene pictures, simpler army vehicles and fewer flames. The story does not change. Turn it off to see the original effects.",
+    "UI_LXLH_whole": "Full-screen scenes for two",
+    "UI_LXLH_whole_tip": "With two players both halves of a scene show the same thing: it fills the screen and the world is drawn only once, which is much lighter. Turn it off if a scene looks wrong.",
     "UI_LXLH_fewer": "Fewer zombies and soldiers",
     "UI_LXLH_fewer_tip": "About a third of the zombies on each floor and half of the soldiers. Counts from the next floor that fills up. It also makes the night easier.",
     "UI_LXLH_does": "player 1 does it",

@@ -7,6 +7,7 @@ Modo liviano, encendido de fábrica, después de la primera partida de verdad: 1
 - **Luces fijas.** Los 13 reflectores se movían sin parar, las lámparas parpadeaban y la claridad subía y bajaba. Cada cambio obliga al juego a redibujar pedazos del mapa. La 0.1.0 lo empeoraba: movía los reflectores a saltos y los apagaba si nadie los miraba.
 - **El camino al objetivo son puntos en la pantalla.** Antes se ponían y sacaban pedazos de piso a cada paso. De paso desaparece el error `Index 2 out of bounds` del dibujo.
 - **Las imágenes de las escenas entran más chicas a la placa:** las 6200 bajan de unos 6 GB a unos 2 GB sin comprimir.
+- **Escenas a pantalla completa de a dos.** Las dos mitades mostraban lo mismo y el mundo se dibujaba dos veces; ahora una sola, en toda la pantalla. Tiene su opción. Si el juego cambia y algo no engancha, quedan las dos mitades de antes.
 - **Detrás de una escena que tapa toda la pantalla el mundo no se dibuja.**
 - **El agua que sube** rehacía el mapa en todos los cuadros; ahora avanza cada 3 segundos. Se dibujan menos llamas.
 - **Vehículos del ejército.** Un blindado tenía 86.000 triángulos con sus ruedas y un camión 66.000; un auto del juego, menos de 1.000. Se simplifican al leerlos del disco, cerca de un veinteavo, sin tocar el archivo del autor.

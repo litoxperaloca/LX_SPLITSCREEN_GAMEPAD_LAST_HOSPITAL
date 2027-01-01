@@ -33,7 +33,7 @@ Last Hospital tells its story to one player. In split-screen it kept mixing up w
 
 <h3><img src=".github/img/t-hace.en.svg" alt="What it does" width="100%"></h3>
 
-- **Scenes for both.** Both halves show the same scene, both players are protected while it lasts, and both controllers work in dialogues and small games.
+- **Scenes for both.** The scene fills the screen and the world is drawn only once, both players are protected while it lasts, and both controllers work in dialogues and small games.
 - **Player 1 leads, player 2 helps.** Player 2 presses X on a goal to call player 1, or holds X to go back to player 1.
 - **Player 2 stays in the story.** Never left behind when the story moves, and comes round next to player 1 instead of dying before the ending.
 - **Everything on your own half.** Tasks, tips, the countdown and the sights.
@@ -71,7 +71,7 @@ Player 1 is the lead and player 2 comes along.
 | When | What happens |
 |---|---|
 | Player 2 joins | They appear next to player 1. They can join when the first scene in the hall ends. |
-| In a scene | Both halves show the same. Both players are protected, and both controllers work in dialogues and small games. |
+| In a scene | It fills the screen; with the option off, both halves show the same. Both players are protected, and both controllers work in dialogues and small games. |
 | When it ends | Each goes back to where they were. If the scene took player 1 somewhere else, player 2 appears next to them. |
 | <kbd>X</kbd> on a goal (player 2) | Calls player 1, if they are within 14 tiles and on the same floor. |
 | <kbd>X</kbd> held (player 2) | Goes back to player 1, if they are far away or on another floor. |
