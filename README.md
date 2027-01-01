@@ -1,106 +1,155 @@
+<p align="center"><a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL"><img src=".github/img/portada.en.jpg" alt="Last Hospital Split. One story, told to both of you." width="100%"></a></p>
+
+<p align="center">
+  <a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL/archive/refs/heads/main.zip"><img src=".github/img/b-zip.en.svg" alt="Download ZIP"></a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405"><img src=".github/img/b-orig.en.svg" alt="Original mod"></a>
+  <a href="#mods"><img src=".github/img/b-todos.en.svg" alt="All LX mods"></a>
+</p>
+
+<div align="center">
+
+**English** · [Español](README.es.md) · [Русский](README.ru.md)
+
+`Project Zomboid B42.21+` · `v0.1.0` · `CC0` · [What's new](CHANGELOG.md)
+
+</div>
+
 # LX Last Hospital Split-Screen + Gamepad
 
-![LX Last Hospital Split-Screen + Gamepad](42/poster.png)
-
-`Project Zomboid B42.21+` · `v0.1.0` · `CC0`
-
-[English](#english) · [Español](#español) · [Русский](#русский)
-
-## English
-
-Splitscreen / split screen / local couch co-op and controller / gamepad patch for Last Hospital, on Project Zomboid Build 42 (B42). Two players, one PC, a controller each.
+Split-screen (splitscreen, local couch co-op) and gamepad patch for [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405), on Project Zomboid Build 42: two players, one PC, a controller each.
 
 Last Hospital tells its story to one player. In split-screen it kept mixing up who the hero was, and player 2 was left out of the scenes.
 
-### What it does
+<table>
+  <tr>
+    <td width="33%" valign="top">Both watch the scenes and play the small games.</td>
+    <td width="33%" valign="top">Tasks, tips and the countdown on each half.</td>
+    <td width="33%" valign="top">Player 1 leads the story and player 2 makes it to the end with them.</td>
+  </tr>
+</table>
 
-- **Scenes for both** — Both halves show the same scene, both players are protected while it lasts, and both controllers work in dialogues and small games.
-- **Player 1 leads, player 2 helps** — Player 2 presses X on a goal to call player 1, or holds X to go back to player 1.
-- **Player 2 stays in the story** — Never left behind when the story moves, and comes round next to player 1 instead of dying before the ending.
-- **Everything on your own half** — Tasks, tips, the countdown and the sights.
-- **Danger counts both** — Soldiers and snipers go for the more exposed player.
-- **Less work per frame** — Searchlights recalculate the light less often, and pictures of finished scenes leave video memory.
-- **LX Split Aim and LX Co-op Fixes keep working** — The original puts other mods to sleep during the story. These stay awake.
+> [!NOTE]
+> **Early version.** Tested outside the game so far: cameras, animations, textures and real frame rates still need a real game. If something breaks, tell me in which scene.
 
-**Early version:** tested outside the game so far. If something breaks, tell me in which scene. Hiding, taking cover on the bridge and climbing the ladder are for player 1 only.
+<h3><img src=".github/img/t-hace.en.svg" alt="What it does" width="100%"></h3>
 
-**Requires:** [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405), [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853). **Load it AFTER** Last Hospital and ZombieBuddy.
+- **Scenes for both.** Both halves show the same scene, both players are protected while it lasts, and both controllers work in dialogues and small games.
+- **Player 1 leads, player 2 helps.** Player 2 presses X on a goal to call player 1, or holds X to go back to player 1.
+- **Player 2 stays in the story.** Never left behind when the story moves, and comes round next to player 1 instead of dying before the ending.
+- **Everything on your own half.** Tasks, tips, the countdown and the sights.
+- **Danger counts both.** Soldiers and snipers go for the more exposed player.
+- **Less work per frame.** Searchlights recalculate the light less often, and pictures of finished scenes leave video memory.
+- **LX Split Aim and LX Co-op Fixes keep working.** The original puts other mods to sleep during the story. These stay awake.
+- **Nothing of Last Hospital is redistributed.** Its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen when the game starts.
 
-First launch: ZombieBuddy asks you to approve this mod's JAR by its SHA-256 before loading it. That is normal.
+### With other mods
 
-**Install:** Subscribe, enable it under Mods and start a NEW game in Last Hospital. Add player 2 when the first scene in the hall ends.
+The original puts other mods’ tasks to sleep while it tells the story. The LX mods that fix split-screen, controllers or performance stay awake: LX_SplitAim, LX_CoopFixes, LX_BetterPerformanceOnLowPCs, LX_LogFixes, LX_GunworksSplit, LX_RasBodySplit, LX_HeliPackSplit, LX_SPLITSCREEN_*. The ones that bring people or needs (Amy, Bandits, taxi, Lifestyle) rest, as the author intended. During scenes the aim assist of LX_SplitAim switches off, because the right stick is the hand, and then goes back to how it was.
 
-Nothing of Last Hospital is redistributed: its files are read from your installed copy and patched in memory. With one player the story is the original one.
+<h3><img src=".github/img/t-mando.en.svg" alt="The two of you" width="100%"></h3>
 
-**License:** CC0 1.0 - public domain.
+Player 1 is the lead and player 2 comes along.
 
-## Español
-
-Parche de [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405) para dos jugadores en la misma PC, con un mando cada uno. Necesita ese mod y ZombieBuddy, y va después de ellos. No se redistribuye nada del original: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla al empezar la partida.
-
-### De a dos
-
-El jugador 1 es el protagonista y el 2 lo acompaña.
-
-| Cuándo | Qué pasa |
+| When | What happens |
 |---|---|
-| Entra el jugador 2 | Aparece al lado del 1. Puede entrar cuando termina la primera escena del hall. |
-| En una escena | Las dos mitades muestran lo mismo. Los dos están protegidos y los dos mandos sirven para los diálogos y los minijuegos. |
-| Al terminar | Cada uno vuelve a donde estaba. Si la escena llevó al 1 a otro lado, el 2 aparece junto a él. |
-| X en un objetivo (jugador 2) | Llama al jugador 1, si está a menos de 14 casillas y en el mismo piso. |
-| X mantenida (jugador 2) | Vuelve con el jugador 1, si está lejos o en otro piso. |
-| El jugador 2 está por morir | Vuelve en sí al lado del 1. El jugador 1 conserva la escena del original. |
-| Lo que hace falta para salir | Cuenta lo que lleve cualquiera de los dos, menos el uniforme: ese lo tiene que llevar el 1. |
-| Soldados y francotiradores | Van contra el jugador más expuesto. |
-| Antes de la noche libre | Ninguno de los dos sale a la calle. |
+| Player 2 joins | They appear next to player 1. They can join when the first scene in the hall ends. |
+| In a scene | Both halves show the same. Both players are protected, and both controllers work in dialogues and small games. |
+| When it ends | Each goes back to where they were. If the scene took player 1 somewhere else, player 2 appears next to them. |
+| <kbd>X</kbd> on a goal (player 2) | Calls player 1, if they are within 14 tiles and on the same floor. |
+| <kbd>X</kbd> held (player 2) | Goes back to player 1, if they are far away or on another floor. |
+| Player 2 is about to die | They come round next to player 1. Player 1 keeps the original scene. |
+| What you need to get out | Whatever either of you carries counts, except the uniform: player 1 has to wear it. |
+| Soldiers and snipers | They go for the more exposed player. |
+| Before the free night | Neither of you goes out to the street. |
 
-Con un solo jugador la historia es la del original.
+With one player the story is the original one.
 
-### Con otros mods
+<h3><img src=".github/img/t-instalar.en.svg" alt="Installing" width="100%"></h3>
 
-El original duerme las tareas de los demás mods mientras cuenta la historia. Siguen despiertos los LX que arreglan pantalla partida, mandos o rendimiento: LX_SplitAim, LX_CoopFixes, LX_BetterPerformanceOnLowPCs, LX_LogFixes, LX_GunworksSplit, LX_RasBodySplit, LX_HeliPackSplit, LX_SPLITSCREEN_*. Los que traen gente o necesidades (Amy, Bandits, taxi, Lifestyle) descansan, como quiere el autor. En las escenas la ayuda de puntería de LX_SplitAim se apaga, porque el stick derecho es la mano, y después vuelve a como estaba.
+**Needs:** [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853), [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405).
 
-### Cómo está hecho
+1. **Get the ZIP.** It is not on Steam yet: [download it here](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL/archive/refs/heads/main.zip), unzip it and copy the folder to your mods, as explained below. On Steam, subscribe to [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853) and [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405).
+2. **Put LX below.** Under **Mods** in the main menu, enable them all and keep this one after ZombieBuddy and Last Hospital. `mod.info` already declares it. Enabling it once covers every player. Saves keep their own list: change it there too.
+3. **Say yes to ZombieBuddy.** The first time, it asks whether it can load the Java part of this mod. That is normal: until you approve it, nothing is loaded.
+4. **Start a new game** in Last Hospital and add player 2 when the first scene in the hall ends.
 
-- `42/media/lua/**/LH1993_*.lua`: parches de texto sobre los archivos del original. Son generados; no se editan a mano.
-- `LXLH_Core.lua`: quién es el protagonista en cada momento, el dibujo en cada mitad, a quién persiguen y qué mods no descansan.
-- `LXLH_Rhythm.lua`: un solo enganche para sus tareas, las luces, los textos y las imágenes que se sueltan.
-- `LXLH_Scene.lua`: las escenas de a dos y LX_SplitAim.
-- `LXLH_Pads.lua`: los mandos y el botón X del jugador 2.
-- `LXLH_Mate.lua`: lo que le pasa al jugador 2 fuera de las escenas.
-- `java-src`: suelta de la placa de video las imágenes de las escenas que ya terminaron y evita que los reflectores obliguen a recalcular la luz en todos los cuadros.
-- `LXLH_Patch.lua`, `LXLH_Notice.lua`, `LXLH_Target.lua` y `Translate/*/UI.json` también son generados.
+<details>
+<summary><b>Installing by hand</b></summary>
 
-### Límites
+1. Download [the ZIP](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL/archive/refs/heads/main.zip) and unzip it.
+2. Rename the folder `LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL-main` to `LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL` and copy it into your mods folder:
+   - Windows: `C:\Users\<you>\Zomboid\mods\`
+   - Linux: `~/Zomboid/mods/`
+   - macOS: `~/Library/Application Support/Zomboid/mods/`
+3. The result must be `...\Zomboid\mods\LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL\42\mod.info`. Start the game, open **Mods** and enable it.
 
-- Probado solo fuera del juego. Falta verlo en partida: cámaras, animaciones, texturas y cuadros por segundo reales.
-- Esconderse, la cobertura del puente y subir la escalera son del jugador 1.
-- El original solo trae inglés y ruso.
+</details>
 
-## Русский
+### Known limits
 
-Патч разделённого экрана (splitscreen, split screen, локальный кооп) и геймпадов для Last Hospital, Project Zomboid Build 42 (B42). Два игрока, один ПК, у каждого свой геймпад.
+- Hiding, taking cover on the bridge and climbing the ladder are for player 1 only.
+- The original only comes in English and Russian.
 
-Last Hospital рассказывает историю одному игроку. На разделённом экране мод путал, кто главный герой, а второй игрок не участвовал в сценах.
+<a name="mods"></a>
 
-### Что делает
+<h3><img src=".github/img/t-suite.en.svg" alt="More mods for two" width="100%"></h3>
 
-- **Сцены для двоих** — Одна сцена на обеих половинах, оба игрока защищены, работают оба геймпада.
-- **Первый ведёт, второй помогает** — X у цели зовёт первого игрока, удержание X возвращает к нему.
-- **Второй остаётся в истории** — Не отстаёт и не погибает до финала, а приходит в себя рядом с первым.
-- **Всё на своей половине** — Задачи, подсказки, обратный отсчёт и прицелы.
-- **Опасность для обоих** — Солдаты и снайперы выбирают более открытого игрока.
-- **Меньше работы на кадр** — Свет пересчитывается реже, картинки прошедших сцен выгружаются из видеопамяти.
-- **LX Split Aim и LX Co-op Fixes работают** — Оригинал усыпляет другие моды на время истории, эти остаются включены.
+**Mods ask for “the player”. Player 1 always answers.** Split-screen is the mode that carries the most bugs in stable B42, and the mods worth playing with are built for singleplayer or online. On a gamepad it is worse: the new aiming will not even let you shoot a zombie on the ground. The LX mods close that gap. Each one stands alone: install only what you need.
 
-**Ранняя версия:** проверена пока только вне игры. Прятаться, укрываться на мосту и лезть по лестнице может только первый игрок.
+<p align="center">
+<a href="https://github.com/litoxperaloca/LX_SplitAim"><img src=".github/img/m-split-aim.jpg" alt="Split Aim. Hit the one crawling at your feet again." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BanditsSplit"><img src=".github/img/m-bandits-split.jpg" alt="Bandits Split. Bandits finally know there are two of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad"><img src=".github/img/m-extraction.jpg" alt="Extraction Mode. Two go in. Two come out." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_ALifeSplit"><img src=".github/img/m-a-life-split.jpg" alt="A-Life Split. NPCs see both of you. And act on it." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_CoopFixes"><img src=".github/img/m-coop-fixes.jpg" alt="Co-op Fixes. The one to install first." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HeliPackSplit"><img src=".github/img/m-heli-pack.jpg" alt="Heli Pack Split. Player 2 gets to fly too." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE"><img src=".github/img/m-joyride.jpg" alt="Joyride Split. One drives. The other shoots from the roof." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING"><img src=".github/img/m-quick-build.jpg" alt="Quick Build. Build without opening the giant window." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE"><img src=".github/img/m-starter-kit.jpg" alt="Starter Kit. Shotgun, machete and backpack from minute one." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE"><img src=".github/img/m-skills-boost.jpg" alt="Skills Boost. Start fighting, not grinding." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NextGenNPCSplit"><img src=".github/img/m-nextgen-npc.jpg" alt="NextGen NPC Split. Amy cooks for both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend"><img src=".github/img/m-revive-friend.jpg" alt="Revive Friend Split. One button to get your friend back up." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo"><img src=".github/img/m-yo-te-llevo.jpg" alt="Yo Te Llevo Split. Leg wound? Get on my shoulder." width="15%"></a>
+<img src=".github/img/m-last-hospital-aca.jpg" alt="Last Hospital Split. One story, told to both of you." width="15%">
+<a href="https://github.com/litoxperaloca/LX_TheodoreSplit"><img src=".github/img/m-theodore.jpg" alt="Theodore Split. Your son finally sees both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NPCBasesSplit"><img src=".github/img/m-npc-bases.jpg" alt="NPC Bases Split. The map keeps filling up as you travel." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HydeCoSplit"><img src=".github/img/m-underground.jpg" alt="Knox Underground Split. Go down together. One mask each." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER"><img src=".github/img/m-texture-optimizer.jpg" alt="Texture Optimizer. A car shows up and the screen doesn’t freeze." width="15%"></a>
+</p>
 
-**Требует:** [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405), [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853). **Загружать ПОСЛЕ** Last Hospital и ZombieBuddy.
+<details>
+<summary><b>What each one does</b></summary>
 
-Первый запуск: ZombieBuddy попросит одобрить JAR этого мода по его SHA-256. Это нормально.
+- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim). Hit the one crawling at your feet again.
+- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit). Bandits finally know there are two of you.
+- [LX Extraction Mode Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad). Two go in. Two come out.
+- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit). NPCs see both of you. And act on it.
+- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes). The one to install first.
+- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit). Player 2 gets to fly too.
+- [LX Joyride Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE). One drives. The other shoots from the roof.
+- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING). Build without opening the giant window.
+- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE). Shotgun, machete and backpack from minute one.
+- [LX Split-Screen Skills Boost](https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE). Start fighting, not grinding.
+- [LX NextGen NPC Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_NextGenNPCSplit). Amy cooks for both of you.
+- [LX Revive Friend Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend). One button to get your friend back up.
+- [LX Yo Te Llevo Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo). Leg wound? Get on my shoulder.
+- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit). Your son finally sees both of you.
+- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit). The map keeps filling up as you travel.
+- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit). Go down together. One mask each.
+- [LX Split-Screen Texture Optimizer](https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER). A car shows up and the screen doesn’t freeze.
 
-**Установка:** Подпишитесь, включите мод и начните НОВУЮ игру в Last Hospital. Второго игрока добавьте после первой сцены в холле.
+</details>
 
-Файлы Last Hospital не распространяются: они читаются из вашей копии и меняются в памяти.
+Found a bug? [Tell me here](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL/issues) and attach the end of your `console.txt` file.
 
-**Лицензия:** CC0 1.0 - общественное достояние.
+If these mods made your co-op run work, you can buy me a coffee.
+
+<a href="https://ko-fi.com/T2O829VMQJ"><img src=".github/img/b-cafe.en.svg" alt="Buy me a coffee"></a>
+
+### License
+
+**CC0 1.0 Universal**, public domain. Do whatever you want with it: copy it, change it, put it in a modpack, publish it, sell it. No permission needed, no credit required (though it is always welcome). See [`LICENSE`](LICENSE).
+
+How it is built, for anyone reading the code: [in Spanish](README.es.md).
+
+<p align="center"><sub>Mods made by <a href="https://github.com/litoxperaloca">litoxperaloca</a>, not affiliated with The Indie Stone. Project Zomboid is theirs, and each original mod belongs to its author.</sub></p>
