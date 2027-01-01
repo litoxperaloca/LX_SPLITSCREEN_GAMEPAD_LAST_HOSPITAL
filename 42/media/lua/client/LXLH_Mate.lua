@@ -139,7 +139,6 @@ end
 
 local function draw(ui)
     local num = LXLH.num()
-    if num == 0 then return end
     local p, now, h = LXLH.hero(), getTimestampMs(), LXLH.h()
     local q = falls[num]
     if q then
@@ -150,9 +149,14 @@ local function draw(ui)
     if note then
         if now > note.till then notes[num] = nil else box(ui, note.text, h * 0.24, 1, 0.82, 0.4) end
     end
-    if q or not p or not LXLH.hasPad(num) then return end
+    if num == 0 or q or not p or not LXLH.hasPad(num) then return end
+    local G = LH1993_Guide
+    local goal = G and G.goal()
+    local cabin = LH1993_SHAFT
+    if goal and goal.action and G.near(p) or cabin and cabin.floorAt(LXLH.main()) and cabin.floorAt(p) then return end -- el cartel del original ya lo dice (LXLH.offer)
     if LXLH.goalAt(p) then
-        box(ui, getText(LXLH.canCall(p) and "UI_LXLH_call" or "UI_LXLH_far"), h * 0.70, 0.35, 1, 0.72)
+        local ok, why = LXLH.canCall(p)
+        box(ui, getText(ok and "UI_LXLH_call" or why), h * 0.70, 0.35, 1, 0.72)
     elseif LXLH.on() and LXLH.apartFromHero(p) then
         box(ui, getText("UI_LXLH_back"), h * 0.78, 0.30, 0.55, 0.80)
     end

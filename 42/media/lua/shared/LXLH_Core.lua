@@ -28,11 +28,20 @@ local function human(num)
     return nil
 end
 
-function LXLH.main() return getSpecificPlayer(0) end
+-- Quien juega se pregunta cientos de veces por cuadro: se busca una vez (LXLH.beat) y cuando entra alguien.
+local first, mates, people = nil, nil, 1
+
+function LXLH.look() first, mates, people = nil, nil, getNumActivePlayers() end
+Events.OnCreatePlayer.Add(LXLH.look)
+
+function LXLH.main()
+    first = first or getSpecificPlayer(0)
+    return first
+end
 
 local actor = nil -- numero del jugador que "es" el protagonista por un momento
 
-function LXLH.hero() return actor and human(actor) or getSpecificPlayer(0) end
+function LXLH.hero() return actor and human(actor) or LXLH.main() end
 
 -- Numero de quien se trata ahora: el de LXLH.as, o el jugador 1.
 function LXLH.num() return actor or 0 end
@@ -52,20 +61,25 @@ end
 
 -- Los que acompanian al jugador 1 y estan vivos.
 function LXLH.mates()
+    if mates then return mates end
     local list = {}
-    for num = 1, MOST do
-        local p = human(num)
-        if p and not p:isDead() then list[#list + 1] = p end
+    if people > 1 then
+        for num = 1, MOST do
+            local p = human(num)
+            if p and not p:isDead() then list[#list + 1] = p end
+        end
     end
+    mates = list
     return list
 end
 
 -- Hay alguien mas que el jugador 1.
-function LXLH.two() return getNumActivePlayers() > 1 and #LXLH.mates() > 0 end
+function LXLH.two() return people > 1 and #LXLH.mates() > 0 end
 
 function LXLH.everyone()
-    local list, p = LXLH.mates(), human(0)
-    if p and not p:isDead() then table.insert(list, 1, p) end
+    local list, p = {}, LXLH.main()
+    if p and not p:isDead() then list[1] = p end
+    for _, q in ipairs(LXLH.mates()) do list[#list + 1] = q end
     return list
 end
 
@@ -149,12 +163,45 @@ local waiting = nil -- el aviso que todavia no dibujo nada
 local STROKES = { "drawRect", "drawRectBorder", "drawTextureScaled", "drawText", "drawTextCentre", "drawTextRight", "drawTextZoomed",
     "drawLine2", "drawTextureAllPoint", "drawTexture", "drawRectStatic", "drawTextureScaledAspect" }
 
+-- Las tareas van arriba a la izquierda, siempre en la misma columna. En media pantalla los avisos del medio no entran al lado:
+-- van debajo.
+local PANEL = 84
+local panels = {} -- [numero] = { bottom, at }
+
+function LXLH.panelAt(bottom)
+    local now, q = getTimestampMs(), panels[drawing]
+    if q and q.at == now then bottom = math.max(bottom, q.bottom) end
+    panels[drawing] = { bottom = bottom, at = now }
+end
+
+-- Desde donde se apilan los avisos del medio.
+function LXLH.top(h)
+    local q = drawing and panels[drawing]
+    if not q or getTimestampMs() - q.at > 300 then return math.floor(h * 0.012) end
+    return math.min(q.bottom + 6, math.floor(h * 0.32)) -- la lista del final elegido es alta
+end
+
+-- La ventana de un logro: en media pantalla, debajo de los demas avisos.
+function LXLH.medalTop(y, height, h, now)
+    if not drawing then return y end
+    return LH1993_Stage.slot(4, height, h, now)
+end
+
 local function clip(ui)
     if not ui.lxStrokes then
         ui.lxStrokes = true
         for _, name in ipairs(STROKES) do
             local stroke = ui[name]
-            if stroke then
+            if name == "drawRect" then
+                ui[name] = function(self, x, y, w, h, ...)
+                    if waiting == self then
+                        waiting = nil
+                        self:setStencilRect(0, 0, LXLH.w(), LXLH.h())
+                    end
+                    if drawing and x == PANEL and w > 3 then LXLH.panelAt(y + h) end
+                    return stroke(self, x, y, w, h, ...)
+                end
+            elseif stroke then
                 ui[name] = function(self, ...)
                     if waiting == self then
                         waiting = nil
@@ -233,7 +280,7 @@ end
 -- =====================================================================
 
 local function views(fn)
-    for num = 0, math.max(1, getNumActivePlayers()) - 1 do fn(num) end
+    for num = 0, math.max(1, people) - 1 do fn(num) end
 end
 
 function LXLH.highlight(o, color, on)
@@ -341,6 +388,20 @@ function LXLH.prompted(p)
         if ok and yes then return true end
     end
     return false
+end
+
+-- "[E] " con teclado y "(X) " con mando: el nombre de un boton ya trae sus parentesis.
+function LXLH.key(name)
+    if string.sub(name, 1, 1) == "(" then return name .. " " end
+    return "[" .. name .. "] "
+end
+
+-- El cartel de un objetivo. Al que acompania le dice quien lo hace, o por que no puede pedirlo ahora. short: entra poco texto.
+function LXLH.offer(action, name, p, short)
+    if not LXLH.isOther() or not LXLH.hasPad(LXLH.num()) then return LXLH.key(name) .. action end
+    local ok, why = LXLH.canCall(p)
+    if ok then return LXLH.key(name) .. action .. " - " .. getText("UI_LXLH_does") end
+    return short and getText(why) or action .. " - " .. getText(why)
 end
 
 -- Las opciones del menu contextual mandan al jugador 1; a los demas les alcanza con el boton X.

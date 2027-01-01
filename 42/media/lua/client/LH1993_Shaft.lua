@@ -7,6 +7,16 @@ require "LXLH_Core"
 
 return LXLH.LoadPatched("media/lua/client/LH1993_Shaft.lua", {
     {
+        id = "un_cartel_por_boton",
+        count = 1,
+        find = [=[
+local text = "[" .. G.key() .. "] " .. T("Shaft_In")
+]=],
+        repl = [=[
+local text = LXLH.offer(T("Shaft_In"), G.key(), p, true)
+]=],
+    },
+    {
         id = "casillas_de_una_vez",
         count = 1,
         find = [=[
@@ -45,6 +55,14 @@ LXLH.w()]=],
 getCore():getScreenHeight()]=],
         repl = [=[
 LXLH.h()]=],
+    },
+    {
+        id = "boton_sin_doble_parentesis",
+        count = "*",
+        find = [=[
+"[" .. G.key() .. "] "]=],
+        repl = [=[
+LXLH.key(G.key())]=],
     },
     {
         id = "un_solo_reloj",

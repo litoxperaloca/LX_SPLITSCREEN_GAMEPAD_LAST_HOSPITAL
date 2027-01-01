@@ -117,6 +117,16 @@ function S.cut(s, font, width)
 ]=],
     },
     {
+        id = "avisos_debajo_de_las_tareas",
+        count = 1,
+        find = [=[
+    y = math.max(y, math.floor(h * 0.012))
+]=],
+        repl = [=[
+    y = math.max(y, LXLH.top(h))
+]=],
+    },
+    {
         id = "menos_zombis_y_soldados",
         group = "menos",
         count = 1,

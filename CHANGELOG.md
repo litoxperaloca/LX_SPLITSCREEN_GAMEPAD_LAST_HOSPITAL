@@ -13,7 +13,10 @@ Modo liviano, encendido de fábrica, después de la primera partida de verdad: 1
 - **Menos zombis y soldados,** con su propia opción: 20 a 37 zombis por piso en vez de 62 a 112, y la mitad de los soldados, que es un ajuste que ya trae el original. Llegan de a pocos al entrar a un piso. También hace la noche más fácil.
 - **La ronda de la mañana** revisaba 300 casillas del mapa en cada cuadro; ahora 40.
 - **Cada casilla que se carga** pasaba por siete funciones del original; ahora por una, que descarta las de afuera del hospital.
-- **Avisos en pantalla dividida:** el recorte de cada mitad se pone solo si hay algo para dibujar.
+- **Avisos en pantalla dividida.** En media pantalla los logros tapaban los consejos y la tarjeta de la hora tapaba las tareas; ahora van uno debajo del otro. El recorte de cada mitad se pone solo si hay algo para dibujar.
+- **Un solo cartel por botón.** El jugador 2 veía dos carteles para la misma X. Ahora uno dice qué tarea es y que la hace el jugador 1, o por qué no se puede todavía.
+- **El jugador 2 ya no interrumpe al 1** si está apuntando, pegando o en medio de una acción. Cuando lo llama, el 1 lee por qué se movió.
+- Un mando sin jugador asignado ya no saltea la presentación.
 - **Buscar el camino** se detiene al llegar al jugador, en vez de recorrer todo el hospital durante 4 segundos.
 - La noche es más clara y pareja, adentro y afuera.
 - Un medidor escribe una línea por minuto en `console.txt` mientras dura la historia.

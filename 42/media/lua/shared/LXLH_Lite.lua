@@ -164,7 +164,7 @@ function LXLH.drawWay(ui, w, h, shown, shut, z)
     local p = LXLH.hero()
     if not p or LXLH.level(p) ~= z or LXLH.inScene() then return end
     local zoom = math.max(0.5, LXLH.zoom())
-    local a, b = math.max(3, 9 / zoom), math.max(2, 5 / zoom)
+    local a, b = math.max(6, 10 / zoom), math.max(4, 6 / zoom)
     for _, e in pairs(shown) do
         if not e.o then
             local x, y = LXLH.sx(e.x + 0.5, e.y + 0.5, z), LXLH.sy(e.x + 0.5, e.y + 0.5, z)

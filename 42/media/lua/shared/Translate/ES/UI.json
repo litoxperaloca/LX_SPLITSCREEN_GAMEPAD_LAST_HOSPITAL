@@ -10,5 +10,8 @@
     "UI_LXLH_lite": "Modo liviano (recomendado)",
     "UI_LXLH_lite_tip": "Luces fijas, noche más clara, el camino al objetivo con puntos, imágenes de las escenas más chicas, vehículos del ejército más simples y menos llamas. La historia no cambia. Apagalo para ver los efectos originales.",
     "UI_LXLH_fewer": "Menos zombis y soldados",
-    "UI_LXLH_fewer_tip": "Cerca de un tercio de los zombis en cada piso y la mitad de los soldados. Vale desde el próximo piso que se llene. También hace la noche más fácil."
+    "UI_LXLH_fewer_tip": "Cerca de un tercio de los zombis en cada piso y la mitad de los soldados. Vale desde el próximo piso que se llene. También hace la noche más fácil.",
+    "UI_LXLH_does": "lo hace el jugador 1",
+    "UI_LXLH_busy": "El jugador 1 está ocupado",
+    "UI_LXLH_called": "El jugador 2 te llamó a esta tarea"
 }

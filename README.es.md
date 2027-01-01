@@ -86,6 +86,8 @@ Con un solo jugador la historia es la del original.
 
 El jugador 1 puede usar teclado y mouse o un mando; los demás, un mando. En una escena sirven todos a la vez y los carteles muestran los controles del último que se usó. Fuera de las escenas cada uno lee los suyos.
 
+El jugador 2 llama al 1 con <kbd>X</kbd> solo si el 1 está libre: si apunta, pega o está en medio de una acción, el cartel lo dice.
+
 <h3><img src=".github/img/t-instalar.es.svg" alt="Instalación" width="100%"></h3>
 
 **Necesita:** [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853), [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405).

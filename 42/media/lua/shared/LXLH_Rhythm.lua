@@ -46,6 +46,7 @@ end
 
 function LXLH.beat()
     now = getTimestampMs()
+    LXLH.look()
     story = LXLH.fresh()
     LXLH.measure(now, story)
     LXLH.arrive(now, story)

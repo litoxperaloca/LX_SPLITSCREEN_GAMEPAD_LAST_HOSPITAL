@@ -58,5 +58,20 @@
     "EN": "About a third of the zombies on each floor and half of the soldiers. Counts from the next floor that fills up. It also makes the night easier.",
     "ES": "Cerca de un tercio de los zombis en cada piso y la mitad de los soldados. Vale desde el próximo piso que se llene. También hace la noche más fácil.",
     "RU": "Примерно треть зомби на каждом этаже и половина солдат. Действует со следующего заполняемого этажа. Ночь при этом легче."
+  },
+  "UI_LXLH_does": {
+    "EN": "player 1 does it",
+    "ES": "lo hace el jugador 1",
+    "RU": "делает игрок 1"
+  },
+  "UI_LXLH_busy": {
+    "EN": "Player 1 is busy",
+    "ES": "El jugador 1 está ocupado",
+    "RU": "Игрок 1 занят"
+  },
+  "UI_LXLH_called": {
+    "EN": "Player 2 called you to this task",
+    "ES": "El jugador 2 te llamó a esta tarea",
+    "RU": "Игрок 2 позвал вас к этой задаче"
   }
 }

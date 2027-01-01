@@ -86,6 +86,8 @@ With one player the story is the original one.
 
 Player 1 can use keyboard and mouse or a controller; everyone else needs a controller. In a scene all of them work at once, and the prompts show the controls of whichever was used last. Outside scenes each player reads their own.
 
+Player 2 can call player 1 with <kbd>X</kbd> only when player 1 is free: if they are aiming, attacking or in the middle of an action, the prompt says so.
+
 <h3><img src=".github/img/t-instalar.en.svg" alt="Installing" width="100%"></h3>
 
 **Needs:** [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853), [Last Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3862656405).

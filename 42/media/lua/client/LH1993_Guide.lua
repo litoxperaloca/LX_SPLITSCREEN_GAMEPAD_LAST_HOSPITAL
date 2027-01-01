@@ -64,6 +64,16 @@ getTimestampMs() - (G.began or 0) > 3000 then G.began = getTimestampMs(); start(
 getTimestampMs() - (G.began or 0) > LXLH.patience(goal) then G.began = getTimestampMs(); LXLH.tryAgain(goal); start() end]=],
     },
     {
+        id = "un_cartel_por_boton",
+        count = 1,
+        find = [=[
+local text = "[" .. G.key() .. "] " .. goal.action
+]=],
+        repl = [=[
+local text = LXLH.offer(goal.action, G.key(), p)
+]=],
+    },
+    {
         id = "puntos_sin_luz",
         group = "puntos",
         count = 1,

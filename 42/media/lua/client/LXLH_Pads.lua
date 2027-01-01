@@ -102,10 +102,20 @@ local function goalAt(p)
 end
 LXLH.goalAt = goalAt
 
+-- Apunta, pega, o esta en medio de algo: no se lo arranca de ahi.
+local function busy(hero)
+    if hero:isAiming() or hero:isAttacking() then return true end
+    local ok, n = pcall(function() return #ISTimedActionQueue.getTimedActionQueue(hero).queue end)
+    return ok and n > 0
+end
+
+-- true, o false y el texto que dice por que.
 function LXLH.canCall(p)
     local hero = LXLH.main()
-    if not hero or hero:isDead() or hero:isAsleep() or hero:getVehicle() then return false end
-    return LXLH.gap(hero, p:getX(), p:getY()) <= CALL and math.abs(hero:getZ() - p:getZ()) < 0.5
+    if not hero or hero:isDead() or hero:isAsleep() or hero:getVehicle() then return false, "UI_LXLH_busy" end
+    if LXLH.gap(hero, p:getX(), p:getY()) > CALL or math.abs(hero:getZ() - p:getZ()) >= 0.5 then return false, "UI_LXLH_far" end
+    if busy(hero) then return false, "UI_LXLH_busy" end
+    return true
 end
 
 -- true: el boton era de la historia y el juego no lo recibe.
@@ -113,12 +123,14 @@ function LXLH.matePress(joypad, button)
     if button ~= Joypad.XButton or joypad.focus or isGamePaused() or LXLH.inScene() then return false end
     local p = getSpecificPlayer(joypad.player)
     if not p or p:isDead() or p:getVehicle() or not goalAt(p) then return false end
-    if not LXLH.canCall(p) then
-        LXLH.tell(joypad.player, "UI_LXLH_far")
+    local ok, why = LXLH.canCall(p)
+    if not ok then
+        LXLH.tell(joypad.player, why)
         return true
     end
     local hero = LXLH.main()
     LXLH.put(hero, p:getX(), p:getY(), p:getZ())
+    LXLH.tell(0, "UI_LXLH_called")
     LH1993_Pad.fire("E")
     return true
 end

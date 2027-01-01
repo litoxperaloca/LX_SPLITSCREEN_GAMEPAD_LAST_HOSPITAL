@@ -81,6 +81,14 @@ getCore():getZoom(0)]=],
 LXLH.zoom()]=],
     },
     {
+        id = "tecla_sin_doble_parentesis",
+        count = "*",
+        find = [=[
+"[" .. S.keyName(Keyboard.KEY_F) .. "] "]=],
+        repl = [=[
+LXLH.key(S.keyName(Keyboard.KEY_F))]=],
+    },
+    {
         id = "un_solo_reloj",
         count = "*",
         find = [=[
