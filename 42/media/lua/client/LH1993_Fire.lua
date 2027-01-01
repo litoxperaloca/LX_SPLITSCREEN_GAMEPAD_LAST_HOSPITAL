@@ -7,6 +7,14 @@ require "LXLH_Core"
 
 return LXLH.LoadPatched("media/lua/client/LH1993_Fire.lua", {
     {
+        id = "menos_llamas",
+        count = 1,
+        find = [=[
+LH1993_HOURS.nearest(l, p, 150)]=],
+        repl = [=[
+LH1993_HOURS.nearest(l, p, LXLH.many(150, 50))]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[

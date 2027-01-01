@@ -15,6 +15,15 @@ p:getInventory():getItemFromTypeRecurse(CARD)]=],
 LXLH.find(p, CARD)]=],
     },
     {
+        id = "menos_zombis_en_la_cuarentena",
+        group = "menos",
+        count = 1,
+        find = [=[
+if Z.mode() == "plain" then N.crowd(p, 2, DEAD) end]=],
+        repl = [=[
+if Z.mode() == "plain" then N.crowd(p, 2, LXLH.fewer and math.floor(DEAD * LXLH.share()) or DEAD) end]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[

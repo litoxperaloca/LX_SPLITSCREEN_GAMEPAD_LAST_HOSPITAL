@@ -7,6 +7,17 @@ require "LXLH_Core"
 
 return LXLH.LoadPatched("media/lua/client/LH1993_Intro.lua", {
     {
+        id = "presentacion_sin_el_mundo",
+        count = 1,
+        find = [=[
+    LH1993_INTRO = ui
+]=],
+        repl = [=[
+    LH1993_INTRO = ui
+    LXLH.watchCover(ui)
+]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[

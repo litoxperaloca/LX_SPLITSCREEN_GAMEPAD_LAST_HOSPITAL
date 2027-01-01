@@ -15,6 +15,14 @@ Events.OnFillWorldObjectContextMenu.Add(function(n, context, objects)]=],
 LXLH.onMenu(function(n, context, objects)]=],
     },
     {
+        id = "casillas_de_una_vez",
+        count = 1,
+        find = [=[
+Events.LoadGridsquare.Add(function(]=],
+        repl = [=[
+LXLH.onSquare(function(]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[

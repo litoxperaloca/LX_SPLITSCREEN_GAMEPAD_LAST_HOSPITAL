@@ -18,6 +18,7 @@ return LXLH.LoadPatched("media/lua/client/LH1993_Stage.lua", {
         repl = [=[
     protect(true)
     LXLH.sceneBegin()
+    LXLH.watchCover(ui)
     hideUI(st)
     S.guard(true)
 ]=],
@@ -113,6 +114,17 @@ function S.wrap(s, font, width)
         repl = [=[
 function S.wrap(s, font, width) return LXLH.wrap(S.cut, s, font, width) end
 function S.cut(s, font, width)
+]=],
+    },
+    {
+        id = "menos_zombis_y_soldados",
+        group = "menos",
+        count = 1,
+        find = [=[
+    return v ~= nil and v[k] == 2
+]=],
+        repl = [=[
+    return LXLH.fewer or v ~= nil and v[k] == 2
 ]=],
     },
     {

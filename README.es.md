@@ -38,9 +38,27 @@ Last Hospital le cuenta su historia a un solo jugador. En pantalla dividida conf
 - **El jugador 2 sigue en la historia.** No se queda atrás cuando la historia cambia de lugar, y en vez de morir antes del final vuelve en sí al lado del 1.
 - **Todo en tu mitad.** Tareas, consejos, cuenta regresiva y miras.
 - **El peligro cuenta a los dos.** Soldados y francotiradores van contra el más expuesto.
-- **Menos trabajo por cuadro.** Los reflectores recalculan la luz menos veces y las imágenes de las escenas terminadas salen de la memoria de video.
+- **Modo liviano, pensado para PC modestas.** Luces fijas, imágenes y vehículos más livianos, y menos zombis. Viene encendido y se puede apagar.
 - **LX Split Aim y LX Co-op Fixes siguen andando.** El original duerme a los demás mods durante la historia. Estos quedan despiertos.
 - **No se redistribuye nada de Last Hospital.** Sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla al empezar la partida.
+
+### Modo liviano
+
+El original pide mucho: reflectores que no paran de moverse, blindados de 86.000 triángulos, unos 6 GB de imágenes sin comprimir y más de 300 zombis en un solo edificio. El modo liviano viene encendido. Se cambia en **Opciones → MODS → LX Last Hospital**.
+
+| Qué | Con el modo liviano |
+|---|---|
+| Luces | Fijas: sin reflectores que barren, lámparas que parpadean ni linternas que se mueven. |
+| Noche | Más clara y pareja, adentro y afuera. |
+| Camino al objetivo | Puntos en la pantalla, no piso iluminado. |
+| Imágenes de las escenas | Hasta 800 píxeles de lado; las animaciones, hasta 500. |
+| Vehículos del ejército | Cerca de un veinteavo de los triángulos. |
+| Escenas que tapan la pantalla | El mundo de atrás no se dibuja. |
+| Agua y fuego | El agua avanza de a tandas y se dibujan menos llamas. |
+
+Aparte, **Menos zombis y soldados** deja un tercio de los zombis de cada piso y la mitad de los soldados. También hace la noche más fácil.
+
+La historia y los objetivos son los mismos.
 
 ### Con otros mods
 
@@ -63,6 +81,10 @@ El jugador 1 es el protagonista y el 2 lo acompaña.
 | Antes de la noche libre | Ninguno de los dos sale a la calle. |
 
 Con un solo jugador la historia es la del original.
+
+### Teclado, mouse y mandos
+
+El jugador 1 puede usar teclado y mouse o un mando; los demás, un mando. En una escena sirven todos a la vez y los carteles muestran los controles del último que se usó. Fuera de las escenas cada uno lee los suyos.
 
 <h3><img src=".github/img/t-instalar.es.svg" alt="Instalación" width="100%"></h3>
 
@@ -168,10 +190,11 @@ Si estos mods te arreglaron el coop, podés invitarme un café.
 - `42/media/lua/**/LH1993_*.lua`: parches de texto sobre los archivos del original. Son generados; no se editan a mano.
 - `LXLH_Core.lua`: quién es el protagonista en cada momento, el dibujo en cada mitad, a quién persiguen y qué mods no descansan.
 - `LXLH_Rhythm.lua`: un solo enganche para sus tareas, las luces, los textos y las imágenes que se sueltan.
+- `LXLH_Lite.lua` y `LXLH_Options.lua`: el modo liviano, sus opciones y un medidor que escribe los cuadros por segundo en `console.txt`.
 - `LXLH_Scene.lua`: las escenas de a dos y LX_SplitAim.
 - `LXLH_Pads.lua`: los mandos y el botón X del jugador 2.
 - `LXLH_Mate.lua`: lo que le pasa al jugador 2 fuera de las escenas.
-- `java-src`: suelta de la placa de video las imágenes de las escenas que ya terminaron y evita que los reflectores obliguen a recalcular la luz en todos los cuadros.
+- `java-src`: achica las imágenes y simplifica los vehículos mientras se leen del disco, suelta las imágenes de las escenas que ya terminaron y evita vueltas de más al recalcular la luz.
 - `LXLH_Patch.lua`, `LXLH_Notice.lua`, `LXLH_Target.lua` y `Translate/*/UI.json` también son generados.
 
 </details>

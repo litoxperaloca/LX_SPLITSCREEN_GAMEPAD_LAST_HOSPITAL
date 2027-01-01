@@ -11,6 +11,8 @@
 ]]
 
 LXLH = LXLH or {}
+LXLH.lite = true -- el modo liviano (LXLH_Lite): lo cambia LXLH_Options
+LXLH.fewer = true -- menos zombis y soldados: tambien
 
 require("LXLH_Patch").install(LXLH, require("LXLH_Target"), "LoadPatched")
 
@@ -141,6 +143,31 @@ end
 
 local told = false
 
+-- El recorte para no pasarse a la otra mitad corta el dibujo en pedazos para la placa, y casi todos los avisos, en casi todos
+-- los cuadros, no tienen nada que mostrar: se pone recien con el primer trazo.
+local waiting = nil -- el aviso que todavia no dibujo nada
+local STROKES = { "drawRect", "drawRectBorder", "drawTextureScaled", "drawText", "drawTextCentre", "drawTextRight", "drawTextZoomed",
+    "drawLine2", "drawTextureAllPoint", "drawTexture", "drawRectStatic", "drawTextureScaledAspect" }
+
+local function clip(ui)
+    if not ui.lxStrokes then
+        ui.lxStrokes = true
+        for _, name in ipairs(STROKES) do
+            local stroke = ui[name]
+            if stroke then
+                ui[name] = function(self, ...)
+                    if waiting == self then
+                        waiting = nil
+                        self:setStencilRect(0, 0, LXLH.w(), LXLH.h())
+                    end
+                    return stroke(self, ...)
+                end
+            end
+        end
+    end
+    waiting = ui
+end
+
 -- Dibuja los avisos del original una vez por jugador, cada vez en su mitad y con el como protagonista.
 function LXLH.each(ui, draw)
     if getNumActivePlayers() < 2 or LXLH.inScene() then return draw(ui) end
@@ -153,9 +180,9 @@ function LXLH.each(ui, draw)
             ui:setX(left)
             ui:setY(top)
             if pad and num > 0 then pad.on = true end
-            ui:setStencilRect(0, 0, LXLH.w(), LXLH.h())
+            clip(ui)
             local ok, err = pcall(LXLH.as, num, draw, ui)
-            ui:clearStencilRect()
+            if waiting == ui then waiting = nil else ui:clearStencilRect() end
             if pad then pad.on = padOn end
             if not ok and not told then
                 told = true
@@ -177,11 +204,13 @@ local AT = { -- que argumentos son x, y de cada funcion de dibujo
 function LXLH.twice(ui, fn, ...)
     if getNumActivePlayers() < 2 or not ui.setStencilRect then return fn(...) end
     local calls = {}
+    local own = {}
     for name in pairs(AT) do
+        own[name] = rawget(ui, name)
         ui[name] = function(_, ...) calls[#calls + 1] = { name, { ... }, select("#", ...) } end
     end
     local ok, a, b = pcall(fn, ...)
-    for name in pairs(AT) do ui[name] = nil end
+    for name in pairs(AT) do ui[name] = own[name] end
     for num = 0, MOST do
         if human(num) then
             local dx, dy = getPlayerScreenLeft(num), getPlayerScreenTop(num)
@@ -208,6 +237,10 @@ local function views(fn)
 end
 
 function LXLH.highlight(o, color, on)
+    if on then -- un objeto de una zona que ya se descargo hace fallar el dibujo de ese cuadro
+        local g = o:getSquare()
+        if not g or not g:getChunk() then return end
+    end
     views(function(num)
         if on and color then o:setHighlightColor(num, color) end
         o:setHighlighted(num, on, false)

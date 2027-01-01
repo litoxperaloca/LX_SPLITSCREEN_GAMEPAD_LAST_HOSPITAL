@@ -7,28 +7,27 @@ require "LXLH_Core"
 
 return LXLH.LoadPatched("media/lua/client/LH1993_Searchlights.lua", {
     {
-        id = "reflectores_con_menos_pasos",
-        group = "reflectores",
+        id = "reflectores_quietos",
         count = 1,
         find = [=[
-        if now - sweepAt > 130 or now < sweepAt then
+local function sweep(now)
+    local p, cell = getPlayer(), getCell()
+    if not p or not cell then return end
 ]=],
         repl = [=[
-        if now - sweepAt > LXLH.SWEEP or now < sweepAt then
+local function sweep(now)
+    local p, cell = getPlayer(), getCell()
+    if not p or not cell then return end
+    if LXLH.lite then for i, m in pairs(moving) do cell:removeLamppost(m.l); moving[i] = nil end return end
 ]=],
     },
     {
-        id = "reflectores_de_a_dos_casillas",
-        group = "reflectores",
+        id = "reflectores_cerca_de_cualquiera",
         count = 1,
         find = [=[
-        local x, y = math.floor(q[1] + math.sin(a) * q[3]), math.floor(q[2] + math.sin(a * 1.7 + 1) * q[4])
-        local near = dark and math.abs(x - p:getX()) < 46 and math.abs(y - p:getY()) < 46 and cell:getGridSquare(x, y, 0) ~= nil
-]=],
+math.abs(x - p:getX()) < 46 and math.abs(y - p:getY()) < 46 and]=],
         repl = [=[
-        local x, y = math.floor((q[1] + math.sin(a) * q[3]) / 2) * 2, math.floor((q[2] + math.sin(a * 1.7 + 1) * q[4]) / 2) * 2
-        local near = dark and LXLH.inSight(cell, x, y)
-]=],
+LXLH.close(x, y, 46) and]=],
     },
     {
         id = "protagonista",

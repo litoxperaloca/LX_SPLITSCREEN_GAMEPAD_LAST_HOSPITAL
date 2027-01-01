@@ -6,6 +6,7 @@
 ]]
 
 require "LXLH_Core"
+require "LXLH_Lite"
 require "LH1993_AGuard"
 LXLH.wakeHelpers() -- antes de enganchar nada: si no, tambien dormiria lo nuestro
 
@@ -19,12 +20,18 @@ local now, story = 0, nil
 -- Las demas llevan su cuenta de cuadros o de tiempo: se llaman siempre, para que todo pase en el mismo momento que en el original.
 local FREE = { LH1993_Army_1 = true, LH1993_Ways_1 = true, LH1993_Chance_1 = true, LH1993_Again_1 = true }
 
+-- Estas trabajan cada 200 ms o mas, y en los demas cuadros solo miran el reloj: en el modo liviano se las llama uno de cada tres.
+local SLOW = {}
+for _, id in ipairs({ "After_1", "Care_1", "Chief_1", "Clue_1", "Heli_1", "Lamps_1", "Mortal_1", "Need_1", "Roof_2", "Score_1", "Sick_1",
+    "Stage_2", "Stage_3", "Steps_1", "Switches_1", "Zone_1" }) do SLOW["LH1993_" .. id] = true end
+
 local tasks, count, told = {}, {}, {}
+local beats = 0
 
 function LXLH.tick(file, fn)
     count[file] = (count[file] or 0) + 1
     local id = file .. "_" .. count[file]
-    tasks[#tasks + 1] = { id = id, fn = fn, free = FREE[id] == true }
+    tasks[#tasks + 1] = { id = id, fn = fn, free = FREE[id] == true, slow = SLOW[id] == true }
 end
 
 function LXLH.tasks() return tasks end
@@ -40,9 +47,12 @@ end
 function LXLH.beat()
     now = getTimestampMs()
     story = LXLH.fresh()
+    LXLH.measure(now, story)
+    LXLH.arrive(now, story)
     local free = story.boom ~= nil and story.boom.st == "free"
-    for _, task in ipairs(tasks) do
-        if free or not task.free then run(task) end
+    beats = beats + 1
+    for i, task in ipairs(tasks) do
+        if (free or not task.free) and not (task.slow and LXLH.lite and (beats + i) % 3 ~= 0) then run(task) end
     end
 end
 Events.OnTick.Add(LXLH.beat)
@@ -59,11 +69,6 @@ function LXLH.story() return kept or LXLH.fresh() end
 -- Las luces
 -- =====================================================================
 
--- El original corre los reflectores cada 130 ms y las ventanas cada 180. Cada luz que se saca o se pone obliga al juego a
--- recalcular la iluminacion de todo lo cargado, y en pantalla partida para las dos vistas.
-LXLH.SWEEP = 450
-
-local REACH = 46
 local spots, spotsAt = {}, -1
 
 -- Donde esta cada uno: se pregunta una vez por cuadro.
@@ -95,21 +100,9 @@ function LXLH.most(n)
     return n
 end
 
--- La mancha de un reflector en x, y: la ve alguno, que esta afuera o mirando por una ventana.
-local ROUND = { { 0, 0 }, { 5, 0 }, { -5, 0 }, { 0, 5 }, { 0, -5 } }
-
-function LXLH.inSight(cell, x, y)
-    if cell:getGridSquare(x, y, 0) == nil then return false end
-    for _, s in ipairs(where()) do
-        if math.abs(x - s.x) < REACH and math.abs(y - s.y) < REACH then
-            local here = s.p:getCurrentSquare()
-            if here and here:isOutside() then return true end
-            for _, d in ipairs(ROUND) do
-                local g = cell:getGridSquare(x + d[1], y + d[2], 0)
-                if g and g:isCanSee(s.num) then return true end
-            end
-        end
-    end
+-- Ese lugar del patio lo tiene cerca alguno.
+function LXLH.close(x, y, r)
+    for _, s in ipairs(where()) do if math.abs(x - s.x) < r and math.abs(y - s.y) < r then return true end end
     return false
 end
 

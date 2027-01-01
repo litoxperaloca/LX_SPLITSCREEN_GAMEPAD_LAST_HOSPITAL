@@ -4,5 +4,11 @@
     "UI_LXLH_back": "Hold (X): go to player 1",
     "UI_LXLH_hello": "Player 1 leads the story. You can help with everything.",
     "UI_LXLH_inside": "Nobody leaves the hospital yet",
-    "UI_LXLH_up": "You come to yourself next to player 1"
+    "UI_LXLH_up": "You come to yourself next to player 1",
+    "UI_LXLH_name": "LX Last Hospital Split-Screen + Gamepad",
+    "UI_LXLH_desc": "Changes take effect at once, except pictures and vehicles already loaded: for those, restart the game.",
+    "UI_LXLH_lite": "Light mode (recommended)",
+    "UI_LXLH_lite_tip": "Steady lights, a brighter night, the way to the goal drawn as dots, smaller scene pictures, simpler army vehicles and fewer flames. The story does not change. Turn it off to see the original effects.",
+    "UI_LXLH_fewer": "Fewer zombies and soldiers",
+    "UI_LXLH_fewer_tip": "About a third of the zombies on each floor and half of the soldiers. Counts from the next floor that fills up. It also makes the night easier."
 }

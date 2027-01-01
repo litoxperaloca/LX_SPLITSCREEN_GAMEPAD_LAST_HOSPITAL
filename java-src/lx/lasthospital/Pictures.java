@@ -101,4 +101,12 @@ public final class Pictures {
         if (before > 2) Core.dirtyGlobalLightsCount = 2;
         return before;
     }
+
+    /** Cuantas vueltas de iluminacion hay pedidas: para el medidor. */
+    @LuaMethod(name = "lxlh_lightJobs", global = true)
+    public static int lightJobs() { return Core.dirtyGlobalLightsCount; }
+
+    /** El modo liviano: las imagenes que se lean desde ahora entran mas chicas (ver Shrink). */
+    @LuaMethod(name = "lxlh_shrink", global = true)
+    public static void shrink(boolean lite) { Shrink.set(lite); }
 }

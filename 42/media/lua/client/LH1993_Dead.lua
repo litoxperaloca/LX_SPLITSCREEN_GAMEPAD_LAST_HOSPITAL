@@ -15,6 +15,33 @@ math.abs(q[1] - p:getX()) + math.abs(q[2] - p:getY()) > far]=],
 LXLH.apart(p, q[1], q[2], lv) > far]=],
     },
     {
+        id = "menos_zombis_por_piso",
+        group = "menos",
+        count = 1,
+        find = [=[
+return easy() and math.floor(FULL[z] * 0.5) or FULL[z] end]=],
+        repl = [=[
+return easy() and math.floor(FULL[z] * LXLH.share()) or FULL[z] end]=],
+    },
+    {
+        id = "zombis_de_a_pocos",
+        group = "de_a_pocos",
+        count = 1,
+        find = [=[
+.. n + N.crowd(p, lv, full(lv) - n))]=],
+        repl = [=[
+.. n + LXLH.gradually(lv, full(lv) - n, function(k) return N.crowd(p, lv, k) end))]=],
+    },
+    {
+        id = "zombis_que_estan_llegando",
+        group = "de_a_pocos",
+        count = 1,
+        find = [=[
+    return full(z) - n - #(]=],
+        repl = [=[
+    return full(z) - n - LXLH.coming(z) - #(]=],
+    },
+    {
         id = "protagonista",
         count = "*",
         find = [=[
